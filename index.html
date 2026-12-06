@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Tour Fund</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="banner" class="banner" hidden>🧪 TEST মোড — মেসেজ শুধু অ্যাডমিনের কাছে যাচ্ছে</div>
+
+<!-- সবার জন্য: অবস্থা -->
+<main id="viewPage">
+  <header class="top">
+    <h1>Tour Fund</h1>
+    <button id="goEntry" class="btn ghost">✍️ এন্ট্রি</button>
+  </header>
+  <section id="summary" class="summary"></section>
+  <section id="list" class="list"></section>
+  <p id="updated" class="muted center"></p>
+  <p id="viewErr" class="err center" hidden></p>
+</main>
+
+<!-- PIN -->
+<main id="pinPage" hidden>
+  <header class="top"><button class="btn ghost" data-back>← ফিরে যাও</button></header>
+  <div class="card center">
+    <h2>PIN দাও</h2>
+    <input id="pinInput" type="password" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="••••••">
+    <p id="pinErr" class="err" hidden></p>
+    <button id="pinOk" class="btn primary wide">ঢুকি</button>
+  </div>
+</main>
+
+<!-- এন্ট্রি -->
+<main id="entryPage" hidden>
+  <header class="top">
+    <button class="btn ghost" data-back>← অবস্থা</button>
+    <button id="logout" class="btn ghost small">বের হও</button>
+  </header>
+
+  <section id="stepName">
+    <h2>১. কার কাছ থেকে নিলে?</h2>
+    <div id="nameChips" class="chips big"></div>
+  </section>
+
+  <section id="stepAmt" hidden>
+    <h2>২. কত টাকা? <span id="whoLabel" class="tag"></span></h2>
+    <div class="seg" id="typeSeg">
+      <button class="on" data-type="Weekly">সাপ্তাহিক</button>
+      <button data-type="Stipend">স্টাইপেন্ড</button>
+    </div>
+    <div id="amtChips" class="chips"></div>
+    <div class="custom">
+      <input id="amtCustom" type="text" inputmode="numeric" placeholder="অন্য পরিমাণ লেখো">
+    </div>
+    <button id="toConfirm" class="btn primary wide" disabled>এগোও</button>
+  </section>
+
+  <section id="recentBox">
+    <h3>সাম্প্রতিক এন্ট্রি</h3>
+    <div id="recent" class="recent"></div>
+  </section>
+</main>
+
+<!-- কনফার্ম / ফলাফল (নিচ থেকে ওঠা কার্ড) -->
+<div id="sheet" class="sheet" hidden>
+  <div class="sheetCard">
+    <div id="sheetBody"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
